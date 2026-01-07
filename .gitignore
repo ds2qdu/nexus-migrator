@@ -1,0 +1,16 @@
+# shell
+nohup.out
+
+# misc
+*.swp
+
+# bin
+bin/*
+
+# log
+log/*.log
+
+# Environment variables (NEVER commit secrets!)
+.env
+*.env
+!.env.example
